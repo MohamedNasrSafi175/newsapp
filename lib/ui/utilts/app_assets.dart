@@ -1,6 +1,7 @@
 class AppAssets {
   static const String _basePath = 'assets/image';
-
+  static const String splashLight = '$_basePath/Splash_light.png';
+  static const String splashDark = '$_basePath/Splash_dark.png';
   static const String businessDark = '$_basePath/busniess_dark.png';
   static const String businessLight = '$_basePath/busniess_light.png';
   static const String entertainmentDark = '$_basePath/entertainment_dark.png';
