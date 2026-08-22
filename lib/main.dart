@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:newsapp/ui/screen/splash/splash_Screen.dart';
+import 'package:newsapp/ui/utilts/app_routes.dart';
 import 'package:newsapp/ui/utilts/app_themes.dart';
 
 void main() {
