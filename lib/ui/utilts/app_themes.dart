@@ -47,17 +47,25 @@ abstract final class AppThemes {
         fontSize: 14,
         color: AppColors.darkColor,
         fontWeight: .w500,
-      ),displayLarge: TextStyle(
-      fontSize: 14,
-      color: AppColors.whiteColor ,
-      fontWeight: .w500,
-    ),
+      ),
+      displayLarge: TextStyle(
+        fontSize: 14,
+        color: AppColors.whiteColor,
+        fontWeight: .w500,
+      ),
       displayMedium: TextStyle(
         fontSize: 12,
         color: AppColors.grayColor,
         fontWeight: .w500,
       ),
+
     ),
+
+    dividerColor: AppColors.whiteColor,
+
+    iconTheme: IconThemeData(color: AppColors.whiteColor, size: 24),
+
+    dividerTheme: DividerThemeData(color: AppColors.whiteColor, thickness: 1),
   );
 
   static ThemeData darkTheme = ThemeData(
@@ -105,16 +113,20 @@ abstract final class AppThemes {
         fontSize: 14,
         color: AppColors.whiteColor,
         fontWeight: .w500,
-      ),displayLarge: TextStyle(
-      fontSize: 14,
-      color: AppColors.darkColor ,
-      fontWeight: .w500,
-    ),
+      ),
+      displayLarge: TextStyle(
+        fontSize: 14,
+        color: AppColors.darkColor,
+        fontWeight: .w500,
+      ),
       displayMedium: TextStyle(
         fontSize: 12,
         color: AppColors.grayColor,
         fontWeight: .w500,
       ),
     ),
+    iconTheme: IconThemeData(color: AppColors.whiteColor, size: 24),
+    dividerColor: AppColors.whiteColor,
+   dividerTheme: DividerThemeData(color: AppColors.whiteColor, thickness: 1),
   );
 }
