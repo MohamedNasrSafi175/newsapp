@@ -4,10 +4,10 @@ import 'package:newsapp/ui/screen/news/news_screen.dart';
 
 abstract final class AppRoutes {
 
-  static MaterialPageRoute home = MaterialPageRoute(
+  static MaterialPageRoute<dynamic> home = MaterialPageRoute(
     builder: (_) => HomeScreen(),
   );
-  static MaterialPageRoute news = MaterialPageRoute(
+  static MaterialPageRoute<dynamic> news = MaterialPageRoute(
     builder: (_) => NewsScreen(),
   );
 }

@@ -14,13 +14,16 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   void initState() {
     super.initState();
-    Future.delayed(Duration(seconds:  2) , () => AppRoutes.home,);
+    Future.delayed(Duration(seconds: 2), () {
+      return Navigator.pushReplacement(context, AppRoutes.home);
+    });
   }
-@override
+
+  @override
   void dispose() {
-    SplashScreen();
     super.dispose();
   }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
